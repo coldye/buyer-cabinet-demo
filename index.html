@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#102a43" />
+  <title>Заявка №853933 · Кабинет покупателя</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Северный поток — на главную"><span class="brand-mark">↗</span><span>Северный поток</span></a>
+      <div class="topbar-right"><span class="secure-dot"></span><span>Личный кабинет</span><button class="avatar" aria-label="Профиль">УП</button></div>
+    </header>
+
+    <main id="top" class="container">
+      <div class="crumbs"><a href="#">Мои заявки</a><span>/</span><span>Заявка №853933</span></div>
+      <section class="hero">
+        <div><p class="eyebrow">Заявка от 19 декабря 2026</p><h1>Заявка №853933</h1><p class="hero-sub">Проверяем наличие и готовим предложение по вашей заявке</p></div>
+        <div class="hero-actions"><span class="status-pill status-blue"><i></i><span id="heroStatus">В обработке</span></span><a class="button button-primary" href="invoice-demo.pdf" download="invoice-853933.pdf"><span class="download-icon">↓</span> Скачать счёт</a></div>
+      </section>
+
+      <section class="demo-strip"><div><span class="demo-label">Режим демонстрации</span><span id="demoDescription">Показываем текущий прогресс заявки</span></div><label class="select-wrap"><span class="sr-only">Состояние заявки</span><select id="stateSelect"><option value="processing">В обработке</option><option value="action">Нужно уточнение</option><option value="ready">Готово к оплате</option></select></label></section>
+
+      <section class="progress-card card"><div class="section-heading"><div><p class="eyebrow">Путь заявки</p><h2>Что происходит сейчас</h2></div><span class="muted">Обновлено только что</span></div><div class="steps"><div class="step is-done"><span class="step-icon">✓</span><div><strong>Заявка получена</strong><small>19 дек, 10:42</small></div></div><div class="step-line done"></div><div class="step is-active" id="stepProcessing"><span class="step-icon">2</span><div><strong>Подбираем товары</strong><small id="stepCaption">9 из 10 позиций подобраны</small></div></div><div class="step-line" id="stepLine"></div><div class="step" id="stepOffer"><span class="step-icon">3</span><div><strong>Предложение готово</strong><small>После подбора последней позиции</small></div></div><div class="step-line"></div><div class="step" id="stepPayment"><span class="step-icon">4</span><div><strong>Оплата и отгрузка</strong><small>Счёт доступен для скачивания</small></div></div></div></section>
+
+      <div class="content-grid"><div class="main-column">
+        <section class="card items-card"><div class="section-heading"><div><p class="eyebrow">Состав заявки</p><h2>Товары <span class="count">9 из 10 подобраны</span></h2></div><span class="legend"><i class="dot matched"></i>Подобрано <i class="dot pending-dot"></i>В подборе</span></div><div id="itemsList" class="items-list"></div></section>
+        <section id="actionCard" class="notice-card"><div class="notice-icon">!</div><div><strong>Одна позиция ещё в подборе</strong><p>Мы ищем подходящий тройник DN160/110 45°. Как только найдём вариант, обновим заявку и пересчитаем итог.</p></div><span class="notice-tag">Без действия</span></section>
+      </div><aside class="side-column">
+        <section class="card total-card"><p class="eyebrow">Предварительный итог</p><div class="total-value" id="totalValue">131 786 ₽</div><p class="total-note">по 9 подобранным позициям</p><div class="divider"></div><div class="total-row"><span>Подобрано</span><strong>9 позиций</strong></div><div class="total-row"><span>Ожидает подбора</span><strong class="orange">1 позиция</strong></div><div class="divider"></div><p class="small-note">Итог может измениться после подбора последнего товара.</p><a class="button button-primary full" href="invoice-demo.pdf" download="invoice-853933.pdf">Скачать PDF-счёт <span>↓</span></a><p class="training-note">Учебный документ · не для оплаты</p></section>
+        <section class="card payer-card"><div class="section-heading"><h2>Плательщик</h2><button class="link-button" id="copyEmail">Копировать email</button></div><strong>ООО «Учебный покупатель»</strong><dl><div><dt>ИНН / КПП</dt><dd>0000000000 / 000000000</dd></div><div><dt>Адрес</dt><dd>Учебный адрес, дом 0</dd></div><div><dt>Email</dt><dd>buyer@example.com</dd></div></dl></section>
+      </aside></div>
+      <footer><span>© 2026 Северный поток</span><span>Все реквизиты и документы учебные</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast">Email скопирован</div>
+  <script src="app.js"></script>
+</body>
+</html>
